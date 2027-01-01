@@ -95,37 +95,42 @@
   <main class="container">
     <span class="badge">OceanFit iOS App</span>
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Effective Date: October 16, 2026 &bull; Last Updated: October 16, 2026</p>
+    <p class="subtitle">Last updated: January 1, 2027</p>
 
     <div class="highlight">
-      <strong>Privacy First Summary:</strong> OceanFit stores 100% of your personal fitness profile, One-Rep Max (1RM) records, and workout logs locally on your iPhone. We do not collect, sell, rent, or transmit your personal data to external servers or third-party analytics providers.
+      <strong>In short:</strong> OceanFit keeps your profile, one-rep maxes and workouts on your own devices. There is no account, no server that receives your data, and no advertising or analytics.
     </div>
 
     <h2>1. Information Stored Locally on Your Device</h2>
     <p>To personalize your training programs, calculate barbell working weights, and track your workout streaks, OceanFit stores the following user-entered data locally on your device using Apple's on-device storage frameworks (<code>UserDefaults</code> and local app container storage):</p>
     <ul>
-      <li><strong>Profile Information:</strong> First name, last name, optional contact fields, height, weight, fitness goal, and activity level.</li>
+      <li><strong>Profile Information:</strong> First name, last name, age, gender, height, weight, fitness goal, activity level, and the trainer you picked.</li>
       <li><strong>Strength &amp; Workout Records:</strong> One-Rep Max (1RM) values (Bench Press, Squat, Deadlift, Overhead Press), completed workout sets, session volume history, active streak count, and custom exercise swaps.</li>
       <li><strong>App Preferences:</strong> Preferred unit system (Imperial lbs/ft or Metric kg/cm), selected workout program, and onboarding completion state.</li>
     </ul>
+    <p>If you use the Apple Watch app, your iPhone sends it your current workout: the program, exercise, set, weight, reps and timers.</p>
 
     <h2>2. No Third-Party Tracking or Analytics</h2>
     <p>OceanFit does <strong>not</strong> embed any third-party advertising SDKs, analytics trackers, or cross-app tracking technologies. As declared in our Apple Privacy Manifest (<code>PrivacyInfo.xcprivacy</code>), <code>NSPrivacyTracking</code> is set to <code>false</code>.</p>
 
-    <h2>3. Network Requests</h2>
-    <p>OceanFit may fetch read-only workout program catalog definitions (<code>workout1.json</code> through <code>workout5.json</code>) over HTTPS from GitHub Pages (<code>https://bretlindquist.github.io/OceanFit-Data/</code>). These requests do not include any personal or device-identifying information, and the app functions completely offline using its built-in 20-program catalog.</p>
+    <h2>3. Apple Health</h2>
+    <p>If you allow it, OceanFit saves each finished workout to Apple Health: the kind of workout and when it started and ended. It also looks for workouts it has already saved, so that none is saved twice. On Apple Watch, it runs a workout session while you train. OceanFit asks for access to workouts only, doesn't read any other health data, and never uses Health data for advertising or shares it with anyone.</p>
+    <p>You can turn this off in your OceanFit profile, or in the Health app under your profile picture, then Apps.</p>
 
-    <h2>4. Optional Trainer Email &amp; Workout Sharing</h2>
+    <h2>4. Network Requests</h2>
+    <p>OceanFit may fetch read-only workout program catalog definitions (<code>workout1.json</code> through <code>workout5.json</code>) over HTTPS from GitHub Pages (<code>https://bretlindquist.github.io/OceanFit-Data/</code>). These requests carry nothing from your profile or workouts. As with any website, GitHub receives your IP address. The app also works offline with its built-in programs.</p>
+
+    <h2>5. Optional Trainer Email &amp; Workout Sharing</h2>
     <ul>
-      <li><strong>Contacting a Trainer:</strong> If you tap "Schedule a Training Session" in your Profile, OceanFit opens Apple's native Mail sheet pre-populated with your chosen workout details. No email is sent unless you explicitly review and send it through your own email account.</li>
+      <li><strong>Contacting a Trainer:</strong> If you tap "Schedule a Training Session" in your Profile, OceanFit opens an email with your name, program, weight, height, fitness goal and activity level filled in. Nothing is sent unless you send it, and you can change it first.</li>
       <li><strong>Workout Share Cards:</strong> If you use the Share button to export a workout summary or Beach Workout Share Card, sharing is handled entirely by Apple's system share sheet (<code>ShareLink</code>) to destinations you choose.</li>
     </ul>
 
-    <h2>5. Deleting Your Data</h2>
-    <p>You have full control over your data at all times. You can permanently erase all saved profile data, 1RM records, and workout history immediately from within the app by opening <strong>Profile &rarr; Reset Profile &amp; Clear All Data</strong>, or by uninstalling the OceanFit app from your iPhone.</p>
+    <h2>6. Deleting Your Data</h2>
+    <p>You have full control over your data at all times. You can permanently erase all saved profile data, 1RM records, and workout history immediately from within the app by opening <strong>Profile &rarr; Reset Profile &amp; Clear All Data</strong>, or by uninstalling the OceanFit app from your iPhone. Workouts already saved to Apple Health stay there until you delete them in the Health app.</p>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or OceanFit's privacy practices, please visit our <a href="support.html">Support Page</a> or contact us via GitHub at <a href="https://github.com/bretlindquist/Oceanfit_iOS/issues">github.com/bretlindquist/Oceanfit_iOS</a>.</p>
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or OceanFit's privacy practices, open an issue at <a href="https://github.com/bretlindquist/OceanFit-Data/issues">github.com/bretlindquist/OceanFit-Data/issues</a>. Issues are public, so please leave out personal details.</p>
 
     <footer>
       &copy; 2026 Bret Allan Lindquist &bull; OceanFit Strength &amp; Beach Conditioning &bull; <a href="support.html">App Support</a>
